@@ -1,0 +1,2 @@
+Welcome to the SESAME wiki!
+SESAME addresses the topics of Intelligent and adaptive algorithms for improving operations at the Guiana Space Centre in Kourou (where the space vehicles are assembled and launched). The aim is to increase launch throughput while enabling optimal shared management of resources. 
